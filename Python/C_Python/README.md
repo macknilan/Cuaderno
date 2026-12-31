@@ -1,875 +1,1029 @@
 <!-- curso_practico_de_python__creacion_de_un_crud_clases -->
 
-# CURSO DE PYTHON DE PLATZI & 🌎
-
-### PROGRAMA DE CURSO -PLATZI-VENTAS-
-
 - :link: [Python Tips - Intermediate Python — Python Tips 0.1 documentation](http://book.pythontips.com/en/latest/index.html)
 - :link: [Built-in Functions](https://docs.python.org/3/library/functions.html)
 - :link: [itertools — Functions creating iterators for efficient looping](https://docs.python.org/3.10/library/itertools.html)
 
-## 1. Learn the Basics
+## 1. Basics
 
-### Python Fundamentals
+- ### [Basic syntax](#1-basic-syntax)
+  - statements, indentation, comments, names, expressions, and how Python blocks are delimited.
 
-- [ ] Basic Syntax
-- [ ] Variables and Data Types
-  - `int`, `float`, `str`, `bool`, `NoneType`
-- [ ] Type Casting
-- [ ] Conditionals (`if`, `elif`, `else`)
-- [ ] Loops (`for`, `while`, `break`, `continue`)
-- [ ] Functions
-  - Arguments, return values, `*args`, `**kwargs`
-- [ ] Built-in Functions
-- [ ] Exception Handling (`try`, `except`, `finally`, `raise`)
+  - ### [Variables](#33-naming-conventions) - [data types](#13-data-types) - [Tipos de datos](#tipos-de-datos) - [Operador de multiplicación de matrices](#-operador-de-multiplicación-de-matrices)
+    - assignment and the core values: numbers, strings, booleans, `None`, and collections.
 
-### Data Structures
+  - ### [Conditionals](#16-control-flow)
+    - `if`, `else-if`, and `else` to select which code runs.
 
-- [ ] Lists
-- [ ] Tuples
-- [ ] Sets
-- [ ] Dictionaries
-- [ ] List / Dict / Set Comprehensions
+  - ### Loops
+    - repeat work with `for` and `while`, and use loop control such as `break` and `continue` where appropriate.
 
-### Modules & Packages
+  - ### Type casting
+    - convert values deliberately, for example from text input to an integer, and handle conversions that can fail.
 
-- [ ] Standard Library (e.g. `os`, `sys`, `math`, `datetime`, `pathlib`)
-- [ ] Importing modules
-- [ ] Creating your own modules
-- [ ] `pip` — Python Package Manager
-- [ ] Virtual Environments ~~(`venv`, `virtualenv`, `pipenv`, `poetry`)~~ `uv`
+  - ### Exceptions
+    - understand tracebacks and use `try`/`except` to handle expected errors without hiding unrelated failures.
 
----
+  - ### Functions and built-in functions
+    - define reusable behavior with parameters and return values; become familiar with built-ins such as `len`, `range`, `enumerate`, and `sum`.
 
-## 2. Object-Oriented Programming (OOP)
+  - ### Lists, tuples, sets, and dictionaries
+    - choose a collection based on whether you need ordering, mutability, uniqueness, or key-based lookup.
 
-- [ ] Classes and Objects
-- [ ] `__init__` and instance variables
-- [ ] Instance vs Class Methods vs Static Methods
-- [ ] Inheritance
-- [ ] Encapsulation
-- [ ] Polymorphism
-- [ ] Magic / Dunder Methods (`__str__`, `__repr__`, `__len__`, etc.)
-- [ ] Dataclasses
+## 2. Python data structures and algorithms
 
----
+This branch develops problem-solving skills and helps you reason about how data is stored, searched, and reorganized. Learn the ideas first, then implement a few examples and compare them with Python’s built-in tools.
 
-## 3. Advanced Python
+- Arrays and linked lists\*\* — compare indexed, contiguous-style sequences with nodes connected by references; in everyday Python, lists are dynamic arrays.
+- **Hash tables** — understand key-value lookup and how dictionaries and sets use hashing.
+- **Heaps, stacks, and queues** — learn common ways of ordering or processing items; Python’s `heapq` and `collections.deque` are useful standard-library tools.
+- **Binary search trees** — explore ordered tree structures and how their shape affects lookup and insertion.
+- **Recursion** — solve a problem by reducing it to smaller instances, while paying attention to base cases and call-stack depth.
+- **Sorting algorithms** — understand comparison-based sorting and complexity; Python’s `sorted()` and `.sort()` are the practical defaults.
 
-- [ ] Iterators and Generators (`yield`)
-- [ ] Decorators
-- [ ] Context Managers (`with` statement)
-- [ ] Lambda Functions
-- [ ] Closures
-- [ ] `*args` and `**kwargs` (deep dive)
-- [ ] Typing and Type Hints (`typing` module)
-- [ ] Regular Expressions (`re` module)
-- [ ] Functional Programming (`map`, `filter`, `reduce`)
+**Practice milestone:** implement a simple search or sorting exercise, explain its expected time complexity, and then compare it with the relevant built-in operation.
 
----
+## 3. Object-oriented programming
 
-## 4. File Handling & I/O
+Use this branch when a program benefits from representing related state and behavior together. Classes are a design tool, not a requirement for every Python program.
 
-- [ ] Reading and Writing Files
-- [ ] Working with CSV files
-- [ ] Working with JSON
-- [ ] Working with XML
-- [ ] File System operations (`pathlib`, `os`, `shutil`)
+- **Classes** — define a new kind of object and initialize instances.
+- **Inheritance** — reuse or specialize behavior through a parent-child relationship; prefer simpler composition when inheritance does not express a genuine relationship.
+- **Methods and special (dunder) methods** — define instance behavior and Python protocols such as `__init__`, `__repr__`, and `__len__`.
 
----
+**Practice milestone:** model one small domain, such as a book or bank account, and give the class a clear public interface.
 
-## 5. Version Control
+Reference: [Python tutorial — classes](https://docs.python.org/3/tutorial/classes.html).
 
-- [ ] Git Basics
-  - `init`, `clone`, `add`, `commit`, `push`, `pull`
-  - Branching and Merging
-  - Pull Requests
-- [ ] GitHub / GitLab
+## 4. Modules and Python language features
 
----
+These topics help organize code and express reusable behavior. They can be studied alongside the basics and OOP branch.
 
-## 6. Data Structures & Algorithms
+- **Modules** — split code into importable files and understand how imports locate names.
+- **Lambdas** — use small anonymous functions where a short callback is clearer than a named function; avoid making them complex.
+- **Decorators** — wrap or extend functions and methods, often to add reusable behavior such as logging or registration.
+- **Iterators** — understand the protocol behind objects that produce values one at a time.
+- **Regular expressions** — search and transform text with patterns; use them when the problem is genuinely pattern-based, not as a substitute for simpler string methods.
+- **List comprehensions** — build a list from an iterable with a concise expression and optional filter.
+- **Generator expressions** — produce values lazily when you want to avoid constructing a full intermediate list.
+- **Programming paradigms** — recognize procedural, object-oriented, and functional styles and choose a style that keeps the solution understandable.
+- **Context managers** — manage setup and cleanup reliably with `with`, commonly for files, locks, and other resources.
 
-- [ ] Big O Notation
-- [ ] Arrays / Linked Lists
-- [ ] Stacks and Queues
-- [ ] Hash Tables / Hash Maps
-- [ ] Trees (Binary Trees, BST)
-- [ ] Graphs
-- [ ] Sorting Algorithms (Bubble, Merge, Quick)
-- [ ] Searching Algorithms (Binary Search)
-- [ ] Recursion
+References: [modules](https://docs.python.org/3/tutorial/modules.html), [iterators and generators](https://docs.python.org/3/howto/functional.html#iterators), [regular expressions](https://docs.python.org/3/library/re.html), and [context managers](https://docs.python.org/3/library/contextlib.html).
 
----
+## 5. Package managers and project setup
 
-## 7. Testing
+### ~~PyPI~~
 
-- [ ] Unit Testing with `unittest`
-- [ ] Testing with `pytest`
-- [ ] Mocking
-- [ ] Test Coverage
-- [ ] TDD (Test-Driven Development) basics
+- the Python Package Index, where many third-party packages are published.
 
----
+### ~~Pip~~
 
-## 8. Python Databases
+- install and manage packages from package indexes.
 
-### Relational Databases
+### ~~Conda~~
 
-- [ ] SQL Basics (SELECT, INSERT, UPDATE, DELETE)
-- [ ] `sqlite3` (built-in)
-- [ ] PostgreSQL with `psycopg2`
-- [ ] ORMs: SQLAlchemy, Django ORM
+— manage packages and environments, including packages outside the Python-only ecosystem.
 
-### Non-Relational Databases
+### [uv](#uv---an-extremely-fast-python-package-and-project-manager-written-in-rust)
 
-- [ ] MongoDB with `pymongo`
-- [ ] Redis with `redis-py`
+— a fast tool for Python package and project workflows.
 
----
+### ~~Poetry~~
 
-## 9. Web Development
+— manage project dependencies, environments, and packaging.
 
-### Frameworks
+### Common packages
 
-- [ ] **Django** — Full-featured web framework
-  - [ ] MVT Pattern
-  - [ ] Models, Views, Templates
-  - [ ] Django REST Framework (DRF)
-  - [ ] Authentication
-  - [ ] Admin Panel
-- [ ] **Flask** — Lightweight microframework
-  - [ ] Routing
-  - [ ] Blueprints
-  - [ ] Flask-SQLAlchemy
-- [ ] **FastAPI** — Modern async API framework
-  - [ ] Pydantic models
-  - [ ] Async/Await
-  - [ ] Auto-generated docs (Swagger / OpenAPI)
+— learn to evaluate a dependency’s purpose, maintenance, documentation, and compatibility before adopting it. ###`pyproject.toml` and configuration
+— use the standard project configuration file to declare metadata and configure tools.
 
-### APIs
+### ~~Pipenv, `virtualenv`, and `pyenv`~~
 
-- [ ] REST API design
-- [ ] Consuming APIs with `requests` and `httpx`
-- [ ] Authentication: JWT, OAuth2, API Keys
-- [ ] GraphQL (optional)
+— related tools for dependency environments or Python interpreter versions; their responsibilities overlap only partly.
 
----
+### Environments — isolate project dependencies so one project’s package versions do not unexpectedly affect another.
 
-## 10. Data Science & Machine Learning (Optional Path)
+References: [Python Packaging User Guide](https://packaging.python.org/), [PyPI](https://pypi.org/), and [the `pyproject.toml` specification](https://packaging.python.org/en/latest/specifications/pyproject-toml/).
 
-### Core Libraries
+## 6. Static typing
 
-- [ ] **NumPy** — Numerical computing
-- [ ] **Pandas** — Data manipulation and analysis
-- [ ] **Matplotlib / Seaborn** — Data visualization
-- [ ] **Scikit-learn** — Machine learning
+Type annotations describe the values a program expects. They improve readability and help tools find mistakes, but ordinary annotations do not validate incoming data at runtime.
 
-### Deep Learning
+- **`typing`** — describe function parameters, return values, collections, and structured data.
+- **Pydantic** — validate and parse data at runtime using declared models; useful at application boundaries such as API requests.
+- **Type checkers: mypy, pyright, and pyre** — analyze annotated code and report type inconsistencies. Pick one and learn its configuration instead of running all of them without a reason.
 
-- [ ] **TensorFlow / Keras**
-- [ ] **PyTorch**
+References: [Python typing documentation](https://docs.python.org/3/library/typing.html) and [Pydantic documentation](https://docs.pydantic.dev/).
 
-### Notebooks
+## 7. Concurrency
 
-- [ ] Jupyter Notebooks / Google Colab
+Concurrency is useful when a program must make progress on multiple tasks. Choose a model based on the workload: waiting for I/O differs from doing CPU-intensive computation.
 
----
+- **GIL** — understand the Global Interpreter Lock in standard CPython and how it affects parallel execution of Python bytecode.
+- **Threading** — commonly useful for overlapping I/O-bound tasks that use blocking libraries.
+- **Multiprocessing** — run work in separate processes; it can use multiple CPU cores but has process and data-transfer overhead.
+- **Asynchrony** — use `async`/`await` and an event loop for many concurrent I/O operations when the libraries involved support asynchronous use.
+- **Related ecosystem tools** — the roadmap also names `gevent`, which provides cooperative concurrency; understand the model and library compatibility before choosing it.
 
-## 11. Automation & Scripting (Optional Path)
+**Practice milestone:** build a small I/O-bound example, then explain why threads or asynchronous I/O suit it better than multiprocessing—or why they do not.
 
-- [ ] Web Scraping: `BeautifulSoup`, `Scrapy`, `Playwright`
-- [ ] Browser Automation: `Selenium`
-- [ ] Task Automation: `schedule`, `APScheduler`
-- [ ] Working with external APIs and webhooks
-- [ ] CLI tools: `argparse`, `click`, `typer`
+References: [threading](https://docs.python.org/3/library/threading.html), [multiprocessing](https://docs.python.org/3/library/multiprocessing.html), and [asyncio](https://docs.python.org/3/library/asyncio.html).
 
----
+## 8. Learn a framework
 
-## 12. DevOps & Deployment
+Choose a framework based on the application you want to build. This branch includes Plotly Dash, `gevent`, `aiohttp`, Pyramid, Tornado, Sanic, FastAPI, Django, and Flask, and displays synchronous, asynchronous, and combined programming-model labels. Treat these as choices to explore, not a checklist or a fixed ranking; check each framework’s current documentation for its supported features.
 
-### Containers
+For your chosen framework, learn routing, request and response handling, configuration, testing, and deployment; compare another only if your project needs it.
 
-- [ ] Docker basics
-  - [ ] Dockerfile
-  - [ ] Docker Compose
-- [ ] Kubernetes (optional)
+References: [Flask](https://flask.palletsprojects.com/), [Django](https://docs.djangoproject.com/), [FastAPI](https://fastapi.tiangolo.com/), [aiohttp](https://docs.aiohttp.org/), [Tornado](https://www.tornadoweb.org/), [Sanic](https://sanic.dev/), [Pyramid](https://trypyramid.com/), and [Plotly Dash](https://dash.plotly.com/).
 
-### CI/CD
+## 9. Code quality: formatting, documentation, and testing
 
-- [ ] GitHub Actions
-- [ ] GitLab CI
+These practices make code easier to review and maintain. They become more important as a project grows or is used by others.
 
-### Cloud
+### Code formatting
 
-- [ ] AWS / GCP / Azure basics
-- [ ] Deploying Django/Flask/FastAPI apps
-  - [ ] Heroku, Railway, Render
-  - [ ] AWS EC2 / Elastic Beanstalk
-  - [ ] Google Cloud Run
+The roadmap lists **Ruff**, **Black**, and **YAPF**. These tools format code consistently; Ruff also provides linting features. Select a formatter and apply it consistently rather than manually debating whitespace.
 
-### Infrastructure as Code (optional)
+### Documentation
 
-- [ ] Terraform
-- [ ] Ansible
+**Sphinx** generates project documentation from reStructuredText and Python docstrings; Markdown is available through an extension such as MyST. Begin with a useful README and clear docstrings, then add generated documentation when the project warrants it.
 
----
+### Testing
 
-## 13. Good Practices
+The roadmap lists **`unittest` / `pyUnit`**, **doctest**, **pytest**, **nose**, and **tox**. Tests check expected behavior and protect against regressions; `tox` helps automate checks across environments. `nose` is a legacy option, so for a new project prefer the standard library’s `unittest` or the widely used `pytest` ecosystem.
 
-- [ ] Clean Code & PEP 8 style guide
-- [ ] Code linting: `flake8`, `ruff`
-- [ ] Formatting: `black`, `isort`
-- [ ] Logging (`logging` module)
-- [ ] Documentation: docstrings, Sphinx
-- [ ] Security best practices
-  - [ ] Dependency auditing (`safety`, `bandit`)
-  - [ ] Environment variable management (`.env`, `python-decouple`)
-- [ ] Design Patterns (Singleton, Factory, Observer, etc.)
-- [ ] SOLID Principles
+**Practice milestone:** write tests for normal behavior and an important failure case, run them automatically, and keep the README’s setup instructions accurate.
 
----
-
-## 14. Build a Portfolio
-
-- [ ] Contribute to open-source Python projects
-- [ ] Build at least 3 full projects (web app, data project, automation)
-- [ ] Publish packages to PyPI
-- [ ] Document your projects with READMEs
-- [ ] Write about what you learn (blog, dev.to, etc.)
+References: [Ruff](https://docs.astral.sh/ruff/), [Sphinx](https://www.sphinx-doc.org/), [unittest](https://docs.python.org/3/library/unittest.html), [doctest](https://docs.python.org/3/library/doctest.html), [pytest](https://docs.pytest.org/), and [tox](https://tox.wiki/).
 
 ---
 
 ---
 
-Virtual Environments [uv](#modules--packages)
-
-- [Instalación](#instalación)
-- [Gestión de Proyectos](#gestión-de-proyectos)
-- [Gestión de Dependencias](#gestión-de-dependencias)
-- [Entornos Virtuales](#entornos-virtuales)
-- [Gestión de Versiones de Python](#gestión-de-versiones-de-python)
-- [Herramientas Globales (uv tool)](#herramientas-globales-uv-tool)
-- [Comandos de pip compatibles](#comandos-de-pip-compatibles)
-- [Ejecutar Scripts](#ejecutar-scripts)
-- [Árbol de Dependencias](#árbol-de-dependencias)
-- [Archivo de Configuración](#archivo-de-configuración)
-- [Referencia rápida de comandos](#referencia-rápida-de-comandos)
-
-#### Instalación
-
-##### Linux / macOS
-
-```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-##### Windows (PowerShell)
-
-```powershell
-powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-```
-
-##### Con pip (alternativa)
-
-```bash
-pip install uv
-```
-
-##### Verificar instalación
-
-```bash
-uv --version
-```
-
-##### Actualizar uv
-
-```bash
-uv self update
-```
-
-##### Desinstalar uv
-
-```bash
-uv self uninstall
-```
-
 ---
 
-##### Gestión de Proyectos
+#### 1. Basic Syntax
 
-`uv` maneja proyectos Python completos usando `pyproject.toml`.
+:link: :point_up:
 
-##### Crear un proyecto nuevo
+Python 3.15 was released on **October 1, 2026** (PEP 790). It is the latest stable release, featuring a mix of language changes, standard library improvements, and performance enhancements. Below is a comprehensive guide covering basic syntax, new features, and PEP 8 style guidelines
 
-```bash
-uv init mi-proyecto
-cd mi-proyecto
-```
+##### 1.1. Keywords (Reserved Words)
 
-Esto genera la siguiente estructura:
+Python 3.15 has **35 reserved keywords** that cannot be used as variable names:
 
 ```
-mi-proyecto/
-├── pyproject.toml   ← configuración del proyecto
-├── README.md
-├── .python-version  ← versión de Python a usar
-└── src/
-    └── main.py
+False, None, True, and, as, assert, async, await, break, class, continue,
+def, del, elif, else, except, finally, for, from, global, if, import, in,
+is, lambda, nonlocal, not, or, pass, raise, return, try, while, with, yield
 ```
 
-##### Crear proyecto en el directorio actual
+**New in 3.15:** `lazy` is added as a **soft keyword** (only has special meaning in import statements).
 
-```bash
-uv init .
-```
-
-##### Crear proyecto tipo librería
-
-```bash
-uv init --lib mi-libreria
-```
-
-##### Crear proyecto tipo aplicación
-
-```bash
-uv init --app mi-app
-```
-
-##### Sincronizar el proyecto (instalar dependencias)
-
-```bash
-uv sync
-```
-
-##### Sincronizar incluyendo dependencias de desarrollo
-
-```bash
-uv sync --dev
-```
-
----
-
-#### Gestión de Dependencias
-
-##### Agregar una dependencia
-
-```bash
-uv add requests
-uv add pandas numpy matplotlib
-```
-
-##### Agregar con versión específica
-
-```bash
-uv add "django>=4.2"
-uv add "fastapi==0.110.0"
-```
-
-##### Agregar dependencia de desarrollo
-
-```bash
-uv add --dev pytest black ruff
-```
-
-##### Agregar dependencia opcional
-
-```bash
-uv add --optional nombre-grupo paquete
-```
-
-##### Eliminar una dependencia
-
-```bash
-uv remove requests
-```
-
-##### Actualizar una dependencia
-
-```bash
-uv add paquete --upgrade
-```
-
-##### Actualizar todas las dependencias
-
-```bash
-uv lock --upgrade
-```
-
-##### Ver dependencias del proyecto
-
-```bash
-uv tree
-```
-
----
-
-#### Entornos Virtuales
-
-##### Crear un entorno virtual
-
-```bash
-uv venv
-```
-
-Crea `.venv/` en el directorio actual.
-
-##### Crear con nombre personalizado
-
-```bash
-uv venv mi-entorno
-```
-
-##### Crear con versión de Python específica
-
-```bash
-uv venv --python 3.11
-uv venv --python 3.12
-```
-
-##### Activar el entorno virtual
-
-**Linux / macOS:**
-
-```bash
-source .venv/bin/activate
-```
-
-**Windows (CMD):**
-
-```cmd
-.venv\Scripts\activate
-```
-
-**Windows (PowerShell):**
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-##### Desactivar el entorno virtual
-
-```bash
-deactivate
-```
-
-##### Ejecutar sin activar el entorno (recomendado con uv)
-
-```bash
-uv run python script.py
-uv run pytest
-uv run flask run
-```
-
----
-
-#### Gestión de Versiones de Python
-
-`uv` puede instalar y gestionar versiones de Python sin necesidad de `pyenv`.
-
-##### Ver versiones de Python disponibles
-
-```bash
-uv python list
-```
-
-##### Instalar una versión de Python
-
-```bash
-uv python install 3.11
-uv python install 3.12
-uv python install 3.13
-```
-
-##### Instalar múltiples versiones
-
-```bash
-uv python install 3.11 3.12 3.13
-```
-
-##### Ver versiones instaladas
-
-```bash
-uv python list --only-installed
-```
-
-##### Establecer versión de Python para el proyecto
-
-```bash
-uv python pin 3.11
-```
-
-Esto crea o actualiza el archivo `.python-version`.
-
-##### Encontrar ruta de Python
-
-```bash
-uv python find
-uv python find 3.11
-```
-
----
-
-#### Herramientas Globales (uv tool)
-
-Permite instalar herramientas de línea de comandos de forma global, aisladas del sistema.
-
-##### Instalar una herramienta global
-
-```bash
-uv tool install black
-uv tool install ruff
-uv tool install httpie
-uv tool install yt-dlp
-uv tool install cookiecutter
-```
-
-La forma recomendada de agregar Ruff a un proyecto es como una dependencia de desarrollo:
-
-🔗 [Managing dependencies](https://docs.astral.sh/uv/concepts/projects/dependencies/) ↗️
-
-```bash
-uv add --dev ruff
-```
-
-Confirmar la instalación:
-
-```bash
-uv ruff --version
-```
-
-Linting con `ruff check`
-
-```bash
-# Revisa todos los archivos en el directorio actual
-uv run ruff check .
-
-# Revisa un archivo específico
-uv run ruff check src/main.py
-
-# Revisa un directorio específico
-uv run ruff check src/
-
-# Arreglar automáticamente los problemas encontrados en el directorio actual
-uv run ruff check --fix .
-
-# Arreglar automáticamente los problemas encontrados en el directorio actual, solo los problemas de tipo I001
-uv run ruff check --fix --select I001 .
-
-# Arreglar automáticamente los problemas encontrados en un archivo específico
-# solo los problemas de tipo E501 en el archivo especificado
-uv run ruff check --fix --select E501 folder/main.py
-
-# Arreglar automáticamente los problemas encontrados en el directorio actual, solo los problemas de tipo I
-uv run ruff check --select I --fix .
-```
-
-Formatting con `ruff check`
-
-```bash
-# Formatee todos los archivos Python
-uv run ruff format .
-
-# Revisar si los archivos están formateados correctamente sin modificarlos
-uv run ruff format --check .
-
-# Mostrar un diff de lo que cambiaría
-uv run ruff format --diff .
-```
-
-##### Ejecutar herramienta sin instalar (temporal)
-
-```bash
-uvx black mi_archivo.py
-uvx ruff check .
-uvx pytest
-```
-
-> `uvx` es un atajo de `uv tool run`
-
-##### Actualizar una herramienta
-
-```bash
-uv tool upgrade black
-```
-
-##### Actualizar todas las herramientas
-
-```bash
-uv tool upgrade --all
-```
-
-##### Ver herramientas instaladas
-
-```bash
-uv tool list
-```
-
-##### Desinstalar una herramienta
-
-```bash
-uv tool uninstall black
-```
-
----
-
-#### Comandos de pip compatibles
-
-`uv` incluye una interfaz compatible con `pip` para facilitar la migración.
-
-##### Instalar paquetes
-
-```bash
-uv pip install requests
-uv pip install -r requirements.txt
-uv pip install "django>=4.2,<5.0"
-```
-
-##### Desinstalar paquetes
-
-```bash
-uv pip uninstall requests
-uv pip uninstall -y requests   # sin confirmación
-```
-
-##### Listar paquetes instalados
-
-```bash
-uv pip list
-uv pip list --outdated         # paquetes con actualizaciones disponibles
-```
-
-##### Ver info de un paquete
-
-```bash
-uv pip show requests
-```
-
-##### Verificar dependencias rotas
-
-```bash
-uv pip check
-```
-
-##### Exportar dependencias
-
-```bash
-uv pip freeze > requirements.txt
-```
-
-##### Instalar en modo editable (desarrollo)
-
-```bash
-uv pip install -e .
-```
-
-##### Forzar reinstalación
-
-```bash
-uv pip install --force-reinstall requests
-```
-
----
-
-#### Ejecutar Scripts
-
-##### Ejecutar un script Python
-
-```bash
-uv run script.py
-uv run python script.py
-```
-
-##### Ejecutar con dependencias inline (PEP 723)
-
-Puedes declarar dependencias directamente en el script:
+You can always check the current keywords:
 
 ```python
-# script.py
-# /// script
-# requires-python = ">=3.11"
-# dependencies = [
-#   "requests",
-#   "rich",
-# ]
-# ///
-
-import requests
-from rich import print
-print(requests.get("https://api.github.com").json())
+import keyword
+print(keyword.kwlist)
 ```
+
+##### 1.2. Identifiers (Names)
+
+- **Rules:** Must start with a letter (a–z, A–Z) or underscore `_`, followed by letters, digits, or underscores.
+- **Case-sensitive:** `myVar` and `myvar` are different.
+- **Non-ASCII:** Unicode characters are allowed (PEP 3131), e.g., `π = 3.14`.
+- **Reserved patterns:** Names starting and ending with double underscores (like `__init__`) are reserved for Python internals.
+
+##### 1.3. Data Types
+
+:link: :point_up:
+
+| Category      | Types                          | Examples                       |
+| ------------- | ------------------------------ | ------------------------------ |
+| **Numbers**   | `int`, `float`, `complex`      | `42`, `3.14`, `2+3j`           |
+| **Text**      | `str`                          | `"hello"`, `'world'`           |
+| **Boolean**   | `bool`                         | `True`, `False`                |
+| **None**      | `NoneType`                     | `None`                         |
+| **Sequences** | `list`, `tuple`, `range`       | `[1,2,3]`, `(1,2)`, `range(5)` |
+| **Mappings**  | `dict`, **`frozendict`** (new) | `{"a": 1}`, `frozendict(a=1)`  |
+| **Sets**      | `set`, `frozenset`             | `{1,2,3}`, `frozenset([1,2])`  |
+| **Sentinel**  | **`sentinel`** (new)           | `sentinel("MISSING")`          |
+
+##### 1.4. Literals
+
+**Numeric literals:**
+
+```python
+42              # Integer
+3.14            # Float
+0xFF            # Hexadecimal (255)
+0o77            # Octal (63)
+0b1010          # Binary (10)
+1_000_000       # Underscores for readability (1000000)
+2+3j            # Complex number
+```
+
+**String literals:**
+
+```python
+"Hello"         # Double quotes
+'World'         # Single quotes
+"""Multi-line""" # Triple quotes
+'''Also multi''' # Triple single quotes
+f"Value: {x}"   # f-string (formatted)
+r"C:\path"      # Raw string (no escape processing)
+b"bytes"        # Bytes literal
+```
+
+**New in 3.15: t-strings** (translation strings, introduced in 3.14, still relevant):
+
+```python
+t"Hello {name}" # Translation-aware string
+```
+
+##### 1.5. Operators
+
+**Arithmetic:**
+
+```python
++   # Addition
+-   # Subtraction
+*   # Multiplication
+/   # Division (always returns float)
+//  # Floor division
+%   # Modulo
+**  # Exponentiation
+```
+
+**Comparison:**
+
+```python
+==  # Equal
+!=  # Not equal
+<   # Less than
+>   # Greater than
+<=  # Less than or equal
+>=  # Greater than or equal
+is  # Identity comparison
+is not  # Negative identity
+in    # Membership test
+not in # Negative membership
+```
+
+**Logical:**
+
+```python
+and   # Logical AND
+or    # Logical OR
+not   # Logical NOT
+```
+
+**Assignment:**
+
+```python
+=     # Simple assignment
++=, -=, *=, /=, //=, %=, **=  # Augmented assignment
+:=    # Walrus operator (assignment expression)
+```
+
+**Bitwise:**
+
+```python
+&   # AND
+|   # OR
+^   # XOR
+~   # NOT
+<<  # Left shift
+>>  # Right shift
+```
+
+**Operator precedence** (highest to lowest):
+
+1. `**` (exponentiation)
+2. `~`, `+`, `-` (unary)
+3. `*`, `/`, `//`, `%`
+4. `+`, `-` (binary)
+5. `<<`, `>>`
+6. `&`
+7. `^`
+8. `|`
+9. Comparison operators (`==`, `!=`, `<`, `>`, `is`, `in`, etc.)
+10. `not`
+11. `and`
+12. `or`
+
+##### 1.6. Control Flow
+
+:link: :point_up:
+
+**Conditional statements:**
+
+```python
+if condition:
+    # code block
+elif another_condition:
+    # code block
+else:
+    # code block
+```
+
+```python
+def calculate_discount(price, customer):
+    if not isinstance(price, (int, float)) or price < 0:
+        raise ValueError("price must be a non-negative number")
+    if customer is None or not customer.get("active", False):
+        return 0
+    return price * 0.10 if customer.get("member", False) else 0
+```
+
+```python
+denominator = 4
+numerator = 20
+
+if denominator != 0 and numerator / denominator > 3:
+    print("The quotient is greater than 3")
+```
+
+```python
+score = 87
+
+if 0 <= score < 60:
+    grade = "F"
+elif 60 <= score < 70:
+    grade = "D"
+elif 70 <= score < 80:
+    grade = "C"
+elif 80 <= score <= 100:
+    grade = "B"
+else:
+    grade = "Invalid score"
+```
+
+```python
+command = "restart"
+
+if command in {"start", "restart"}:
+    print("Starting service")
+elif command in {"stop", "shutdown"}:
+    print("Stopping service")
+else:
+    print("Unknown command")
+```
+
+**Operador condicional ternario**
+
+```python
+temperature = 29
+
+message = "Hot" if temperature >= 25 else "Comfortable"
+```
+
+```python
+username = ""
+
+display_name = username.strip() if username and username.strip() else "Guest"
+```
+
+```python
+measurements = [-3, 0, 5, -1, 8]
+
+non_negative = [value if value >= 0 else 0 for value in measurements]
+```
+
+```python
+score = 76
+
+result = "pass" if score >= 60 else ("borderline" if score >= 50 else "fail")
+```
+
+**For loop:**
+
+```python
+for item in iterable:
+    # code block
+else:
+    # runs if loop completes without break
+```
+
+**While loop:**
+
+```python
+while condition:
+    # code block
+else:
+    # runs if loop completes without break
+```
+
+**Match statement** (structural pattern matching, from 3.10):
+
+```python
+match value:
+    case 1:
+        print("One")
+    case str(s):
+        print(f"String: {s}")
+    case _:
+        print("Default")
+```
+
+**Loop control:**
+
+```python
+break      # Exit loop immediately
+continue   # Skip to next iteration
+pass       # Do nothing (placeholder)
+```
+
+##### 1.7. Functions
+
+```python
+def function_name(positional, /, positional_or_keyword, *, keyword_only, **kwargs):
+    """Docstring describing the function."""
+    return value
+```
+
+**Parameter types:**
+
+- `/` — Everything before it is **positional-only**
+- `*` — Everything after it is **keyword-only**
+- `*args` — Arbitrary positional arguments (tuple)
+- `**kwargs` — Arbitrary keyword arguments (dict)
+
+**Lambda expressions:**
+
+```python
+square = lambda x: x ** 2
+```
+
+##### 1.8. Classes
+
+```python
+class MyClass(BaseClass):
+    class_attribute = "value"
+
+    def __init__(self, param):
+        self.instance_attribute = param
+
+    def method(self):
+        return self.instance_attribute
+
+    @classmethod
+    def class_method(cls):
+        return cls.class_attribute
+
+    @staticmethod
+    def static_method():
+        return "static"
+
+    @property
+    def prop(self):
+        return self.instance_attribute
+```
+
+##### 1.9. Exception Handling
+
+```python
+try:
+    # risky code
+except SpecificError as e:
+    # handle specific error
+except (Error1, Error2):
+    # handle multiple errors
+except Exception as e:
+    # catch-all for exceptions
+else:
+    # runs if no exception occurred
+finally:
+    # always runs
+```
+
+**Raising exceptions:**
+
+```python
+raise ValueError("Invalid value")
+raise  # Re-raise current exception
+```
+
+##### 1.10. Context Managers
+
+```python
+with open("file.txt", "r") as f:
+    content = f.read()
+```
+
+#### 2. New Features in Python 3.15
+
+##### 2.1. PEP 810: Explicit Lazy Imports
+
+The `lazy` keyword defers module loading until first use, improving startup time:
+
+```python
+lazy import json
+lazy from pathlib import Path
+
+print("Application started")  # json and pathlib NOT loaded yet
+
+payload = json.loads('{"status": "ok"}')  # json loaded here
+path = Path("/tmp/report.json")            # pathlib loaded here
+```
+
+**Key points:**
+
+- Module is NOT loaded at import time
+- Module is loaded on first access of the imported name
+- Loaded only once (subsequent accesses reuse the module)
+- Wildcard imports (`lazy from module import *`) are always eager
+- For backward compatibility, use `__lazy_modules__ = ["module_name"]` before a regular import
+
+**Before/After comparison:**
+
+```python
+# Before: Inline import (repeated overhead)
+def process_data(data):
+    import json  # Re-resolved on every call
+    return json.dumps(data)
+
+# After: Lazy import at module level
+lazy import json
+def process_data(data):
+    return json.dumps(data)  # Loaded once on first call
+```
+
+##### 2.2. PEP 814: `frozendict` Built-in Type
+
+An immutable, hashable dictionary type:
+
+```python
+# Creating a frozendict
+version_info = frozendict({"major": 3, "minor": 15, "patch": 0})
+print(version_info)  # frozendict({'major': 3, 'minor': 15, 'patch': 0})
+
+# Can be used as dictionary keys
+cache = {}
+options = frozendict(language="en", format="json")
+cache[options] = "cached result"
+
+# Can be used in sets
+variants = {
+    frozendict(region="eu", debug=False),
+    frozendict(region="us", debug=False),
+}
+
+# Immutable — modifications raise TypeError
+try:
+    version_info["next_minor"] = 16  # TypeError!
+except TypeError as e:
+    print(e)  # 'frozendict' object does not support item assignment
+```
+
+**Use cases:**
+
+- Safe configuration objects that cannot be mutated
+- Dictionary keys (since frozendict is hashable)
+- API boundaries where immutability is desired
+
+##### 2.3. PEP 661: `sentinel` Built-in Type
+
+Creates named placeholder values for distinguishing "no value provided" from `None`:
+
+```python
+MISSING = sentinel("MISSING")
+
+def update_name(name: str | None | MISSING = MISSING):
+    if name is MISSING:
+        return  # No value was provided
+    # name is either a string or None
+
+# Clean representation
+print(MISSING)  # MISSING (not <object object at 0x...>)
+
+# Type-safe usage
+def get_timeout(value: float | None | MISSING = MISSING) -> float:
+    if value is MISSING:
+        return 30.0
+    return value
+```
+
+```python
+import pickle
+
+MISSING = sentinel("MISSING")
+
+
+def display_name(name: str | None | MISSING = MISSING) -> str:
+    if name is MISSING:
+        return "No se proporcionó ningún nombre."
+    if name is None:
+        return "Se proporcionó None explícitamente."
+    return f"Nombre: {name}"
+
+
+def main() -> None:
+    print(f"Argumento omitido: {display_name()}")
+    print(f"None explícito: {display_name(None)}")
+    print(f"Nombre recibido: {display_name('Ada')}")
+    print(f"Representación legible: {MISSING!r}")
+    preserves_identity = pickle.loads(pickle.dumps(MISSING)) is MISSING
+    print(f"¿pickle conserva la identidad?: {preserves_identity}")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+```python
+"""PEP 661: make an explicit 'argument was not provided' value."""
+
+import pickle
+
+
+MISSING = sentinel("MISSING")
+
+
+def display_name(name: str | MISSING = MISSING) -> str:
+    if name is MISSING:
+        return "Anonymous developer"
+    return name
+
+
+def main() -> None:
+    print(display_name())
+    print(display_name("Arjan"))
+    print(f"readable repr: {MISSING!r}")
+    print(f"pickle keeps identity? {pickle.loads(pickle.dumps(MISSING)) is MISSING}")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+**Advantages over `object()`:**
+
+- Clean string representation (`MISSING` vs `<object object at 0x...>`)
+- Preserves identity when copied or pickled
+- Works directly in type annotations
+- Clearer intent in function signatures
+
+##### 2.4. PEP 798: Unpacking in Comprehensions
+
+The `*` and `**` unpacking operators now work inside comprehensions:
+
+```python
+# Unpacking iterables in list comprehensions
+nested = [[1, 2, 3], [4, 5], [6], [7, 8, 9]]
+flat = [*sub for sub in nested]
+print(flat)  # [1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+# Unpacking in set comprehensions
+pairs = [("1", 4), ("2", 5), ("3", 6)]
+flat_set = {*pair for pair in pairs}
+print(flat_set)  # {'1', 4, '2', 5, '3', 6}
+
+# Unpacking dicts in dict comprehensions
+configs = [{"lr": 0.1}, {"epochs": 5}, {"lr": 0.01}]
+merged = {**c for c in configs}
+print(merged)  # {'lr': 0.01, 'epochs': 5} (last value wins)
+
+# Generator expressions
+gen = (*it for it in its)  # Equivalent to itertools.chain.from_iterable()
+```
+
+```python
+"""PEP 798: flatten iterables and merge mappings directly in a comprehension."""
+
+
+def main() -> None:
+    weekly_scores = [[8, 9], [10], [7, 8]]
+    all_scores = [*scores for scores in weekly_scores]
+    # all_scores = [scores for scores in weekly_scores for score in scores]
+
+    feature_flags = [
+        {"dark_mode": False, "beta_search": True},
+        {"dark_mode": True, "new_editor": True},
+    ]
+    merged_flags = {**flags for flags in feature_flags}
+
+    print(f"flattened scores: {all_scores}")
+    print(f"merged flags: {merged_flags}")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+```python
+"""Ejemplos de desempaquetado en comprensiones según PEP 798 (Python 3.15).
+
+El operador * expande los elementos de un iterable y ** expande las claves y
+valores de un diccionario dentro de la expresión de salida de la comprensión.
+"""
+
+
+def main() -> None:
+    # Lista: combina los elementos de listas, tuplas y rangos.
+    lotes = [[1, 2], (3, 4), range(5, 7)]
+    numeros = [*lote for lote in lotes]
+    print(f"Lista aplanada: {numeros}")
+
+    # Cadena: al ser iterable, cada palabra se expande en sus caracteres.
+    palabras = ("sol", "luna")
+    letras = [*palabra for palabra in palabras]
+    print(f"Caracteres de las palabras: {letras}")
+
+    # Conjunto: une los elementos y elimina automáticamente los duplicados.
+    grupos = ({1, 2, 3}, [3, 4], (4, 5))
+    numeros_unicos = {*grupo for grupo in grupos}
+    print(f"Unión de grupos: {sorted(numeros_unicos)}")
+
+    # Diccionario: combina mapas; si una clave se repite, gana el valor posterior.
+    configuraciones = (
+        {"region": "eu", "debug": False},
+        {"region": "us", "debug": True, "timeout": 30},
+    )
+    configuracion = {**opciones for opciones in configuraciones}
+    print(f"Configuración combinada: {configuracion}")
+
+    # Generador: produce los elementos de forma perezosa, al consumirlos.
+    bloques = ((10, 11), [12, 13], range(14, 16))
+    valores = (*bloque for bloque in bloques)
+    print(f"¿Es un generador?: {iter(valores) is valores}")
+    print(f"Primer valor: {next(valores)}")
+    print(f"Valores restantes: {list(valores)}")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+```
+Lista aplanada: [1, 2, 3, 4, 5, 6]
+Caracteres de las palabras: ['s', 'o', 'l', 'l', 'u', 'n', 'a']
+Unión de grupos: [1, 2, 3, 4, 5]
+Configuración combinada: {'region': 'us', 'debug': True, 'timeout': 30}
+¿Es un generador?: True
+Primer valor: 10
+Valores restantes: [11, 12, 13, 14, 15]
+```
+
+**Replaces:**
+
+- `itertools.chain()` and `itertools.chain.from_iterable()`
+- Nested comprehensions for flattening
+- `functools.reduce()` for merging
+
+##### 2.5. PEP 686: UTF-8 as Default Encoding
+
+Python now uses **UTF-8 as the default text encoding** regardless of system locale:
+
+```python
+"""PEP 686: omitted text-file encodings now default to UTF-8."""
+
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+
+def main() -> None:
+    message = "Python 3.15 says: café, 你好, 🚀"
+
+    with TemporaryDirectory() as directory:
+        path = Path(directory) / "greeting.txt"
+        # No encoding= argument: Python 3.15 uses UTF-8 regardless of locale.
+        path.write_text(message)
+        print(path.read_text())
+
+    print("For reusable applications, still specify encoding='utf-8' explicitly.")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+```python
+# Before 3.15: encoding depended on system locale (problematic on Windows)
+# Python 3.15: always UTF-8
+
+with open("tmp.txt", "w") as f:
+    print(f.encoding)  # utf-8 (always)
+```
+
+**Impact:**
+
+- Most significant on Windows, where locale-dependent encoding caused issues
+- Code that opens files without explicit `encoding=` argument may behave differently
+- Audit code that relies on non-UTF-8 encodings before upgrading
+
+##### 2.6. PEP 799: Profiling Package
+
+A new `profiling` package with the **Tachyon** high-frequency statistical sampling profiler:
+
+Profiling (perfilado) es medir cómo se comporta un programa mientras se ejecuta para encontrar qué funciones o partes consumen más tiempo. Sirve para decidir dónde optimizar, no para comprobar si el programa es correcto.
+En Python 3.15, el PEP 799 organiza estas herramientas bajo profiling. Para empezar, puedes usar profiling.sampling —también conocido como Tachyon—, que toma muestras de las llamadas activas del programa periódicamente. Por defecto, toma aproximadamente 1.000 muestras por segundo y estima dónde se fue el tiempo; no cronometra cada llamada con exactitud.
+
+```python
+#  ejemplo_perfil.py
+
+def sumar_cuadrados(cantidad: int) -> int:
+    total = 0
+    for numero in range(cantidad):
+        total += numero * numero
+    return total
+
+
+def procesar() -> int:
+    resultado = 0
+    for _ in range(30):
+        resultado += sumar_cuadrados(100_000)
+    return resultado
+
+
+if __name__ == "__main__":
+    print(procesar())
+```
+
+Desde la terminal, ejecútalo bajo el perfilador:
 
 ```bash
-uv run script.py   # instala dependencias automáticamente
+python -m profiling.sampling ejemplo_perfil.py
 ```
 
-##### Ejecutar módulos
+El perfilador ejecuta el programa y muestra un informe. Si sumar_cuadrados aparece con muchas muestras, significa que el programa pasaba una parte importante del tiempo dentro de esa función; ahí sería un buen lugar para investigar posibles mejoras. Los valores son estimaciones estadísticas, así que pueden variar entre ejecuciones.  
+También puedes pedir un gráfico interactivo:
 
 ```bash
-uv run -m pytest
-uv run -m http.server 8080
+python -m profiling.sampling run --flamegraph ejemplo_perfil.py
 ```
 
-##### Ejecutar comandos del entorno
+**Diferencia rápida**
 
-```bash
-uv run flask run
-uv run uvicorn main:app --reload
-uv run manage.py runserver
+- `profiling.sampling`: toma muestras de forma periódica; útil para detectar los puntos calientes con bajo impacto.
+- `profiling.tracing`: registra eventos de llamadas y retornos; ofrece conteos precisos, pero suele añadir más sobrecarga.
+
+_Aclaración_: el uso documentado de `profiling.sampling` es mediante comandos como los anteriores; no necesitas importar una función `start()` / `stop()` para este ejemplo. La herramienta requiere Python 3.15 o posterior.
+
+```python
+import profiling.sampling
+
+# Profile a running process without restarting
+profiling.sampling.start()
+# ... run code ...
+profiling.sampling.stop()
+profiling.sampling.print_stats()
 ```
+
+**Features:**
+
+- Attaches to running processes without restarting
+- Async-aware profiling with task-based stack reconstruction
+- Opcode-level profiling for instruction-level analysis
+- Multiple output formats
+
+##### 2.7. PEP 831: Frame Pointers Enabled by Default
+
+CPython is now built with frame pointers enabled by default, improving profiling and debugging performance.
+
+##### 2.8. PEP 803: Stable ABI for Free-Threaded Builds
+
+The stable ABI now supports free-threaded (no GIL) builds, enabling C extensions to work with free-threaded Python.
+
+##### 2.9. PEP 829: Package Startup Configuration Files
+
+New mechanism for package startup configuration via `pystartup.cfg` files.
+
+##### 2.10. JIT Compiler Improvements
+
+The experimental JIT compiler has been significantly upgraded:
+
+- **7–8%** geometric mean performance improvement on x86-64 Linux
+- **11–12%** speedup on AArch64 macOS
+
+#### 3. PEP 8 — Style Guide for Python Code
+
+PEP 8 is the official style guide. Key rules:
+
+##### 3.1. Code Layout
+
+**Indentation:** Use **4 spaces** per indentation level.
+
+```python
+# Correct
+def my_function():
+    if condition:
+        do_something()
+
+# Wrong (tabs)
+def my_function():
+→   if condition:
+→→→   do_something()
+```
+
+**Line length:** Maximum **79 characters** for code, **72 characters** for docstrings and comments.
+
+**Blank lines:**
+
+- Two blank lines before top-level function and class definitions
+- One blank line before method definitions inside classes
+
+##### 3.2. Imports
+
+```python
+# Correct: separate lines
+import os
+import sys
+
+# Correct: from imports
+from subprocess import Popen, PIPE
+
+# Wrong: multiple imports on one line
+import sys, os
+```
+
+**Order:** Standard library → related third-party → local application.
+
+##### 3.3. Naming Conventions
+
+:link: :point_up:
+
+| Type      | Convention              | Example         |
+| --------- | ----------------------- | --------------- |
+| Variables | `snake_case`            | `my_variable`   |
+| Functions | `snake_case`            | `my_function()` |
+| Classes   | `PascalCase`            | `MyClass`       |
+| Constants | `UPPER_SNAKE_CASE`      | `MAX_SIZE`      |
+| Modules   | `snake_case`            | `my_module.py`  |
+| Private   | `_leading_underscore`   | `_internal_var` |
+| Dunder    | `__double_underscore__` | `__init__`      |
+
+##### 3.4. Whitespace
+
+```python
+# Correct
+x = 1
+y = 2
+long_variable = x + y
+result = my_function(x, y)
+
+# Wrong
+x=1
+y =2
+long_variable = x  +  y
+result = my_function( x , y )
+```
+
+##### 3.5. Comments
+
+```python
+# Good: concise, explains why
+x = x + 1  # Compensate for border
+
+# Bad: obvious
+x = x + 1  # Add 1 to x
+```
+
+##### 3.6. Type Hints (Modern Python)
+
+```python
+def greet(name: str, age: int = 0) -> str:
+    """Return a greeting string."""
+    return f"Hello {name}, age {age}"
+
+# Union types
+def process(value: str | int | None) -> bool:
+    ...
+
+# Generic types
+from typing import List, Dict, Optional
+items: List[str] = []
+mapping: Dict[str, int] = {}
+optional: Optional[str] = None
+```
+
+#### 4. Summary of Python 3.15 Changes
+
+| Feature                     | PEP | Description                         |
+| --------------------------- | --- | ----------------------------------- |
+| Lazy imports                | 810 | `lazy import` defers module loading |
+| `frozendict`                | 814 | Immutable, hashable dict type       |
+| `sentinel`                  | 661 | Named placeholder values            |
+| Unpacking in comprehensions | 798 | `*` and `**` in comprehensions      |
+| UTF-8 default encoding      | 686 | UTF-8 regardless of locale          |
+| Profiling package           | 799 | Tachyon sampling profiler           |
+| Frame pointers              | 831 | Enabled by default                  |
+| Stable ABI free-threaded    | 803 | C extensions for no-GIL builds      |
+| Package startup config      | 829 | `pystartup.cfg` files               |
+| JIT improvements            | —   | 7–12% performance gains             |
+| TypedDict extra items       | 728 | TypedDict with typed extra items    |
+| TypeForm annotation         | 747 | Annotating type forms               |
+| Disjoint bases              | 800 | Disjoint bases in type system       |
+
+Python 3.15 will receive bugfix updates for **2 years** and security updates for **5 years** (until approximately October 2031).
 
 ---
 
-#### Árbol de Dependencias
+#### Tipos de datos
 
-##### Ver árbol completo del proyecto
-
-```bash
-uv tree
-```
-
-##### Ver árbol de un paquete específico
-
-```bash
-uv tree --package requests
-```
-
-##### Ver dependencias inversas (qué usa este paquete)
-
-```bash
-uv tree --invert --package urllib3
-```
-
-##### Ver árbol con profundidad limitada
-
-```bash
-uv tree --depth 2
-```
-
-Ejemplo de salida:
-
-```
-mi-proyecto v0.1.0
-├── requests v2.31.0
-│   ├── certifi v2024.2.2
-│   ├── charset-normalizer v3.3.2
-│   ├── idna v3.6
-│   └── urllib3 v2.2.1
-└── fastapi v0.110.0
-    ├── pydantic v2.6.4
-    └── starlette v0.36.3
-```
-
----
-
-#### Archivo de Configuración
-
-`uv` usa `pyproject.toml` como archivo principal de configuración.
-
-##### Ejemplo de `pyproject.toml`
-
-```toml
-[project]
-name = "mi-proyecto"
-version = "0.1.0"
-description = "Mi proyecto Python"
-requires-python = ">=3.11"
-dependencies = [
-    "requests>=2.31.0",
-    "fastapi>=0.110.0",
-]
-
-[project.optional-dependencies]
-dev = [
-    "pytest>=7.0",
-    "black>=24.0",
-    "ruff>=0.3.0",
-]
-
-[tool.uv]
-dev-dependencies = [
-    "pytest>=7.0",
-]
-
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
-```
-
-##### Configuración global de uv
-
-En Linux/macOS: `~/.config/uv/uv.toml`
-
-```toml
-# Índice de paquetes alternativo
-index-url = "https://pypi.org/simple"
-
-# No crear entornos virtuales automáticamente
-no-venv = false
-
-# Cache
-cache-dir = "~/.cache/uv"
-```
-
----
-
-#### Referencia rápida de comandos
-
-##### Proyectos
-
-| Comando          | Descripción                        |
-| ---------------- | ---------------------------------- |
-| `uv init nombre` | Crear proyecto nuevo               |
-| `uv sync`        | Instalar dependencias del proyecto |
-| `uv lock`        | Generar/actualizar lock file       |
-| `uv build`       | Construir paquete distribuible     |
-| `uv publish`     | Publicar en PyPI                   |
-
-##### Dependencias
-
-| Comando                | Descripción                       |
-| ---------------------- | --------------------------------- |
-| `uv add paquete`       | Agregar dependencia               |
-| `uv add --dev paquete` | Agregar dependencia de desarrollo |
-| `uv remove paquete`    | Eliminar dependencia              |
-| `uv tree`              | Ver árbol de dependencias         |
-
-##### Entornos
-
-| Comando                 | Descripción                  |
-| ----------------------- | ---------------------------- |
-| `uv venv`               | Crear entorno virtual        |
-| `uv venv --python 3.11` | Crear con versión específica |
-| `uv run comando`        | Ejecutar en el entorno       |
-
-##### Python
-
-| Comando                  | Descripción                |
-| ------------------------ | -------------------------- |
-| `uv python list`         | Ver versiones disponibles  |
-| `uv python install 3.12` | Instalar versión de Python |
-| `uv python pin 3.11`     | Fijar versión del proyecto |
-
-##### Herramientas globales
-
-| Comando                   | Descripción                       |
-| ------------------------- | --------------------------------- |
-| `uv tool install paquete` | Instalar herramienta global       |
-| `uv tool upgrade --all`   | Actualizar todas las herramientas |
-| `uv tool list`            | Ver herramientas instaladas       |
-| `uvx paquete`             | Ejecutar sin instalar             |
-
-##### pip compatible
-
-| Comando                    | Descripción           |
-| -------------------------- | --------------------- |
-| `uv pip install paquete`   | Instalar paquete      |
-| `uv pip uninstall paquete` | Desinstalar paquete   |
-| `uv pip list`              | Listar paquetes       |
-| `uv pip freeze`            | Exportar dependencias |
-| `uv pip check`             | Verificar conflictos  |
-
-### Tipos de datos
+:link: :point_up:
 
 1. **Numeric Types**: int, float, complex
 2. **Sequence Types**: list, tuple, range
@@ -880,116 +1034,168 @@ cache-dir = "~/.cache/uv"
 7. **Boolean Type**: bool
 8. **None Type**: None (This is a special type representing the absence of a value or a null value)
 
-### Formatos & f-strings
+##### Formatos & f-strings
 
-Also, check out:
+- :link: [pyformat.info](https://pyformat.info/)
+- :link: [Python 3.15 Format String Syntax](https://docs.python.org/3.15/library/string.html#format-string-syntax)
+- :link: [bairesdev.com/tools/strftime](https://bairesdev.com/tools/strftime)
 
-- :link: <a href="https://pyformat.info/" target="_blank">pyformat</a>
-- :link: <a href="https://strftime.org/" target="_blank">strftime.org</a>
+###### String Literals and Formatting
 
-### String Formatting
+Quotes and escape sequences are interpreted when Python creates a string literal. String formatting is a separate step: `.format()` fills replacement fields with values, while f-strings (covered below) evaluate expressions inside a string literal.
 
-Basic formatting:
-
-`#`: Write a comment `# this is a comment`
-
-`\n`: New Line
-
-`\t`: Tab
-
-`\\` or `//`: Allowed Slash
-
-`\'`: Allowed Single Quote
-
-`\"`: Allowed Double quote
-
-`{{` or `}}`: Allowed single curly bracket in formatted strings
-
-`"your single-line text"`: Wrap a single quote (`'`) or double quote (`"`) around text / numbers to make it a string.
-
-`\`: A `slash` in front of a `return`/`enter` will escape that. Allowing for multi-line strings without the triple quotes. Such as:
+- `#` starts a comment in Python code when it is outside a string; it is ordinary text inside a string.
+- `\n` inserts a newline and `\t` inserts a tab. For example, `"one\ntwo"` contains two lines.
+- `\\` represents a literal backslash. A forward slash (`/`) does not need escaping; `//` is also Python's floor-division operator.
+- Use matching quote styles or escape a quote: `'She said "hello".'` and `"She said \"hello\"."` both contain double quotes.
+- A raw string such as `r"C:\Users\Mina\notes.txt"` keeps backslashes literal, which is convenient for Windows paths and regular expressions.
+- A backslash at the end of a physical source line joins it to the next line without adding a newline. Triple-quoted strings preserve line breaks:
 
 ```py
-"this is my string example\
-when I close it here"
+joined = "first line \
+continued on the same line"
+multiline = """first line
+second line"""
 ```
 
-`""" your multi-line text"""`: Wrap 3x single quotes (```) or 3x double quotes (`"`) around a lot of text to allow for multi-line strings. Such as:
+The source spelling `{{` and `}}` produces literal braces in `.format()` strings and f-strings. Single braces mark replacement fields:
 
 ```py
-"""this is my string example
-when I close it here"""
+"{{status}}: {}".format("ready")
+# '{status}: ready'
 ```
 
-#### The `.format()` method
+###### The `.format()` method
 
-_Empty_
+Call `.format()` on a string to fill its replacement fields. A field has the general shape `{field_name!conversion:format_spec}`; the field name can be empty, as in `{}`. The field identifies a value, the optional conversion changes how it is converted to text, and the optional format specification controls its display. The `!conversion` and `:format_spec` parts can be used independently or together.
+
+**Automatic positional fields** are filled from arguments in order:
 
 ```py
-"{} {}".format("Hello", "World")
+"Hello, {}! You have {} new messages.".format("Mina", 3)
+# 'Hello, Mina! You have 3 new messages.'
 ```
 
-_Positional_
+**Numbered fields** can select and repeat positional arguments:
 
 ```py
-"{0} {1} {0}".format("Hello", "World")
+"{1}, {0}, {1}".format("tea", "coffee")
+# 'coffee, tea, coffee'
 ```
 
-_Keyword_
+**Named fields** use keyword arguments. Positional and named fields can also be combined:
 
 ```py
-"{first} {second} {first}".format(first="Hello", second="World")
+"{name} has {count:03d} messages".format(name="Ada", count=7)
+# 'Ada has 007 messages'
+
+"{} scored {score:.1f}".format("Mina", score=98.75)
+# 'Mina scored 98.8'
 ```
 
-_Positional & Keyword_
+Fields can access an argument's attribute or an item by key or index. For example, `{user[name]}` looks up the key `name` in the `user` mapping:
 
 ```py
-"{0} {second} {0}".format("Hello", second="World")
-
-"{0} {1} {2['hello']}".format("Hello", "World", {'hello': 'sup'})
+"{user[name]} chose {0[1]}".format(["tea", "coffee"], user={"name": "Ada"})
+# 'Ada chose coffee'
 ```
 
-_Unpacking a Dictionary_
+Use `!s`, `!r`, or `!a` before `:` to request `str()`, `repr()`, or `ascii()` conversion. `!r` is especially useful when debugging because it shows a value's representation:
 
 ```py
-data = {'name': 'Hodor', 'email': 'holdthe@door.com'}
-txt = 'Name: {name}\nEmail: {email}'.format(**data)
-print(txt)
+"Value: {!r}".format("hello")
+# "Value: 'hello'"
 ```
 
-_Numbers, Floats & Decimals_
-
-Number / Integer
+The format specification follows `:`. Common options control alignment, fill, width, precision, grouping, and type:
 
 ```py
-"{:d}".format(32)
+"|{:<8}|{:^8}|{:>8}|".format("left", "center", "right")
+# '|left    | center |   right|'
+
+"{:*^9}".format("cat")
+# '***cat***'
+
+"${:,.2f}".format(12345.678)
+# '$12,345.68'
+
+"{:08.2f}".format(12.5)
+# '00012.50'
+
+"{:.1%}".format(0.256)
+# '25.6%'
 ```
 
-or
+Here `<`, `^`, and `>` mean left, center, and right alignment; `*` is the fill character; `08.2f` requests a width of 8, zero padding, and two digits after the decimal point; and `.1%` displays a percentage with one decimal place. The comma groups thousands, while `f` selects fixed-point notation.
+
+Nested fields in a format specification are useful for values such as a width that is known only at runtime:
 
 ```py
-"{}".format(32)
+"{value:>{width}.2f}".format(value=12.5, width=8)
+# '   12.50'
 ```
 
-Float / Decimal
+To include literal braces in the result, double them as `{{` and `}}`; a single pair is a replacement field. Automatic numbering (`{}`) and manual positional numbering (`{0}`) cannot be mixed in the same format string. For the complete syntax and the full format-specification mini-language, see the [Python 3.15 documentation](https://docs.python.org/3.15/library/string.html#format-string-syntax).
+
+###### Más conceptos y ejemplos de `.format()`
+
+Una cadena de formato es una plantilla: el texto fuera de las llaves se copia tal cual y cada campo entre llaves selecciona un valor para insertar. El campo puede referirse a un argumento posicional (`{0}`), uno nombrado (`{nombre}`), un atributo (`{0.real}`) o un elemento (`{participantes[0]}`). A diferencia de un f-string, `.format()` no evalúa expresiones arbitrarias dentro de las llaves; calcula primero el resultado y pásalo como argumento.
+
+**Acceder a atributos e índices:** después del argumento se puede usar un punto para obtener un atributo y corchetes para obtener un elemento:
 
 ```py
-"{:f}".format(32)
+numero = 3 + 2j
+'Parte real: {0.real:.1f}; parte imaginaria: {0.imag:.1f}'.format(numero)
+# 'Parte real: 3.0; parte imaginaria: 2.0'
+
+'Primer participante: {participantes[0]}'.format(participantes=['Ana', 'Luis'])
+# 'Primer participante: Ana'
 ```
+
+**Desempaquetar un diccionario:** `**` pasa sus pares clave-valor como argumentos nombrados, cuyos nombres deben coincidir con los campos:
 
 ```py
-pi = 3.14159265359
-"{:f}".format(pi)
+coordenadas = {'latitud': '37.24N', 'longitud': '-115.81W'}
+'Coordenadas: {latitud}, {longitud}'.format(**coordenadas)
+# 'Coordenadas: 37.24N, -115.81W'
 ```
 
-Limit to `n` decimal places. Replace `4` below with the number of decimal places to round to.
+**Mostrar números en distintas bases:** el signo `#` agrega el prefijo de la base, como `0x` para hexadecimal o `0b` para binario:
 
 ```py
-pi = 3.14159265359
-"{:.4f}".format(pi)
+'Decimal: {0:d}; hexadecimal: {0:#x}; binario: {0:#b}'.format(42)
+# 'Decimal: 42; hexadecimal: 0x2a; binario: 0b101010'
 ```
 
-#### The `%` method
+**Elegir el ancho en tiempo de ejecución:** los campos anidados permiten construir parte de la especificación de formato con otro argumento. Se sustituyen antes de interpretar el formato exterior; solo se admite un nivel de anidamiento:
+
+```py
+'{valor:>{ancho}.2f}'.format(valor=12.5, ancho=8)
+# '   12.50'
+```
+
+**Usar una conversión para depurar:** `!r` aplica `repr()` al valor antes de formatearlo, por lo que las comillas y caracteres especiales quedan visibles:
+
+```py
+'Nombre: {!r}'.format('Ana\nLuis')
+# "Nombre: 'Ana\\nLuis'"
+```
+
+**Formato específico de un tipo:** los objetos `datetime` interpretan directivas de fecha y hora en la especificación de formato:
+
+```py
+from datetime import datetime
+
+instante = datetime(2010, 7, 4, 12, 15, 58)
+'{:%Y-%m-%d %H:%M:%S}'.format(instante)
+# '2010-07-04 12:15:58'
+```
+
+Consulta la [documentación oficial de Python sobre la sintaxis de cadenas de formato](https://docs.python.org/3/library/string.html#format-string-syntax) para ver la gramática completa y las opciones de la mini-lengua de formato.
+
+###### `%` formatting (legacy style)
+
+The `%` operator is an older formatting style. New code will usually be clearer with `.format()` or f-strings.
 
 _Positional - Strings or Numbers_
 
@@ -1043,7 +1249,9 @@ pi = 3.14159265359
 "%.2f" % (pi)
 ```
 
-#### `f` Strings (aka `f-string`)
+###### `f` Strings (aka `f-string`)
+
+Prefix a string literal with `f` to evaluate expressions inside `{}`. Like `.format()`, f-strings support format specifications after `:`; for example, `:.2f` rounds a number for display to two decimal places.
 
 _Strings or Number variables_
 
@@ -1051,8 +1259,7 @@ _Strings or Number variables_
 first = "Hello"
 second = "World"
 third = 32.3122
-fourth = "{:.2f}".format(third)
-f"{first} {second} {first.upper()} {third} {fourth}"
+f"{first} {second} {first.upper()} {third:.2f}"
 ```
 
 _Dictionary_
@@ -1136,7 +1343,6 @@ value = decimal.Decimal("12.34567")
 print(f"result: {value:{width}.{precision}}")
 
 # result:      12.35
-# result:     12.35
 ```
 
 Formato de fechas.
@@ -1147,9 +1353,153 @@ now = datetime.now()
 print(f"Current date and time: {now:%Y-%m-%d %H:%M:%S}")
 ```
 
-### Clases
+#### @ Operador de multiplicación de matrices
 
-22
+:link: :point_up:
+
+El operador `@` en Python representa la **multiplicación matricial**. Para entenderlo, conviene distinguirlo de la multiplicación normal.
+
+**`*` frente a `@`**
+
+En bibliotecas como NumPy, `*` multiplica los valores que están en las mismas posiciones. En cambio, `@` **combina filas de la primera matriz con columnas de la segunda y suma los productos**.
+
+Por ejemplo, con estas matrices:
+
+```python
+A = [[1, 2],
+     [3, 4]]
+
+B = [[5, 6],
+     [7, 8]]
+```
+
+El primer valor del resultado se calcula usando la primera fila de `A` y la primera columna de `B`:
+
+```text
+1 × 5 + 2 × 7 = 19
+```
+
+El resultado completo de `A @ B` sería:
+
+```text
+[[19, 22],
+ [43, 50]]
+```
+
+No se calcula simplemente multiplicando cada casilla de `A` por la casilla correspondiente de `B`; eso es lo que hace `*` con arreglos de NumPy.
+
+**¿Cuándo se puede multiplicar?**
+
+El número de columnas de la primera matriz debe coincidir con el número de filas de la segunda. Por ejemplo, una matriz de tamaño `2 × 3` puede multiplicarse por una de tamaño `3 × 4`. El resultado tendrá tamaño `2 × 4`.
+
+**Ejemplo con NumPy**
+
+Las listas normales de Python no permiten usar `@` directamente. Con NumPy, sí:
+
+```python
+import numpy as np
+
+A = np.array([[1, 2],
+              [3, 4]])
+B = np.array([[5, 6],
+              [7, 8]])
+
+print(A @ B)
+```
+
+Esto imprime:
+
+```text
+[[19 22]
+ [43 50]]
+```
+
+En cambio, `A * B` daría `[[5, 12], [21, 32]]`, porque multiplica los elementos correspondientes.
+
+**¿Por qué existe `@`?**
+
+Antes de Python 3.5 no había un operador dedicado a la multiplicación matricial. Se añadió en Python 3.5 para que expresiones matemáticas y científicas fueran más claras. El lenguaje define el operador, pero el tipo de dato debe implementarlo: por eso se usa habitualmente con NumPy u otras bibliotecas. En una clase propia, se puede definir mediante el método `__matmul__`.
+
+**<ins>Como regla rápida: si quieres multiplicar matrices o arreglos con la operación de álgebra lineal, usa `@`; si quieres multiplicar valores elemento por elemento en NumPy, usa `*`.</ins>**
+
+Ejemplo paso a paso: multiplicar matrices con `@`
+
+Usaremos estas matrices:
+
+```text
+A = [[1, 2],
+     [3, 4]]
+
+B = [[5, 6],
+     [7, 8]]
+```
+
+El resultado tendrá 2 filas y 2 columnas. Para calcular cada elemento, multiplicamos una fila de `A` por una columna de `B` y sumamos los productos.
+
+1. **Primera fila, primera columna**: `1 × 5 + 2 × 7 = 19`
+2. **Primera fila, segunda columna**: `1 × 6 + 2 × 8 = 22`
+3. **Segunda fila, primera columna**: `3 × 5 + 4 × 7 = 43`
+4. **Segunda fila, segunda columna**: `3 × 6 + 4 × 8 = 50`
+
+Por tanto:
+
+```text
+A @ B = [[19, 22],
+         [43, 50]]
+```
+
+```python
+A = [[1, 2],
+     [3, 4]]
+
+B = [[5, 6],
+     [7, 8]]
+
+resultado = [[0, 0],
+             [0, 0]]
+
+for fila in range(len(A)):
+    for columna in range(len(B[0])):
+        for k in range(len(B)):
+            resultado[fila][columna] += A[fila][k] * B[k][columna]
+
+print(resultado)
+```
+
+:point_down:
+
+```bash
+[[19, 22], [43, 50]]
+```
+
+**En Python con NumPy**
+
+```python
+import numpy as np
+
+A = np.array([[1, 2],
+              [3, 4]])
+B = np.array([[5, 6],
+              [7, 8]])
+
+resultado = A @ B
+print(resultado)
+```
+
+La salida será:
+
+```text
+[[19 22]
+ [43 50]]
+```
+
+Las listas normales de Python no implementan `@` por sí solas; en este ejemplo usamos arreglos de NumPy. En NumPy, `A * B` multiplicaría los valores correspondientes posición por posición, mientras que `A @ B` realiza la multiplicación matricial.
+
+**Idea para recordar**
+
+- `@`: combina filas y columnas, multiplicando y sumando.
+- `*`: en NumPy, multiplica elemento por elemento.
+- Para poder multiplicar dos matrices, el número de columnas de la primera debe coincidir con el número de filas de la segunda.
 
 ##### Uso de listas
 
@@ -3884,30 +4234,662 @@ if __name__ == "__main__":
 
 ```
 
-```py
+---
 
+#### uv - An extremely fast Python package and project manager, written in Rust
+
+[uv web](https://docs.astral.sh/uv/) :link: :arrow_upper_right:
+
+- [Instalación](#linux--macos)
+- [Gestión de Proyectos](#gestión-de-proyectos)
+- [Gestión de Dependencias](#gestión-de-dependencias)
+- [Entornos Virtuales](#entornos-virtuales)
+- [Gestión de Versiones de Python](#gestión-de-versiones-de-python)
+- [Herramientas Globales (uv tool)](#herramientas-globales-uv-tool)
+- [Comandos de pip compatibles](#comandos-de-pip-compatibles)
+- [Ejecutar Scripts](#ejecutar-scripts)
+- [Árbol de Dependencias](#árbol-de-dependencias)
+- [Archivo de Configuración](#archivo-de-configuración)
+- [Referencia rápida de comandos](#referencia-rápida-de-comandos)
+
+##### Linux / macOS
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
-```py
+##### Windows (PowerShell)
 
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
-```py
+##### Con pip (alternativa)
 
+```bash
+pip install uv
 ```
 
-```py
+##### Verificar instalación
 
+```bash
+uv --version
 ```
 
-```py
+##### Actualizar uv
 
+```bash
+uv self update
 ```
 
-```py
+##### Desinstalar uv
 
+```bash
+uv self uninstall
 ```
 
-```py
+##### Gestión de Proyectos
+
+`uv` maneja proyectos Python completos usando `pyproject.toml`.
+
+##### Crear un proyecto nuevo
+
+```bash
+uv init mi-proyecto
+cd mi-proyecto
+```
+
+Esto genera la siguiente estructura:
 
 ```
+mi-proyecto/
+├── pyproject.toml   ← configuración del proyecto
+├── README.md
+├── .python-version  ← versión de Python a usar
+└── src/
+    └── main.py
+```
+
+##### Crear proyecto en el directorio actual
+
+```bash
+uv init .
+```
+
+##### Crear proyecto tipo librería
+
+```bash
+uv init --lib mi-libreria
+```
+
+##### Crear proyecto tipo aplicación
+
+```bash
+uv init --app mi-app
+```
+
+- `uv` init: inicializa un proyecto nuevo.
+- `--app`: indica que el proyecto es una aplicación (un programa que ejecutas), no una librería. Es el valor por defecto, así que uv init mi-app hace lo mismo.
+- `mi-app`: nombre del proyecto. Como lo pasas como argumento, uv crea una carpeta con ese nombre y el proyecto dentro.
+
+```bash
+mi-app/
+├── .git/               (repositorio git inicializado)
+├── .gitignore
+├── .python-version     (versión de Python del proyecto)
+├── README.md
+├── main.py             (script de ejemplo)
+└── pyproject.toml      (configuración y dependencias)
+```
+
+Diferencia con `--lib`: si usaras `uv init --lib mi-libreria`, crearía una estructura pensada para publicar un paquete (con carpeta `src/mi_libreria/` y un sistema de build configurado), en lugar de un simple `main.py`.
+
+Después puedes entrar y ejecutar:
+
+```bash
+cd mi-app
+uv run main.py
+```
+
+##### Sincronizar el proyecto (instalar dependencias)
+
+```bash
+uv sync
+```
+
+##### Sincronizar incluyendo dependencias de desarrollo
+
+```bash
+uv sync --dev
+```
+
+Esto crea (o actualiza) el archivo .python-version en el directorio actual con el contenido 3.12.  
+Ejemplos:
+
+```bash
+uv python pin 3.12
+```
+
+```bash
+uv python pin 3.12.4      # versión exacta
+uv python pin 3.11        # solo versión minor
+uv python pin pypy@3.10   # otra implementación
+uv python pin --global 3.12   # crea el archivo global (en ~/.config/uv/.python-version)C
+```
+
+##### Gestión de Dependencias
+
+###### Agregar una dependencia
+
+```bash
+uv add requests
+uv add pandas numpy matplotlib
+```
+
+###### Agregar con versión específica
+
+```bash
+uv add "django>=4.2"
+uv add "fastapi==0.110.0"
+```
+
+###### Agregar dependencia de desarrollo
+
+```bash
+uv add --dev pytest black ruff
+```
+
+###### Agregar dependencia opcional
+
+```bash
+uv add --optional nombre-grupo paquete
+```
+
+###### Eliminar una dependencia
+
+```bash
+uv remove requests
+```
+
+###### Actualizar una dependencia
+
+```bash
+uv add paquete --upgrade
+```
+
+###### Actualizar todas las dependencias
+
+```bash
+uv lock --upgrade
+```
+
+###### Ver dependencias del proyecto
+
+```bash
+uv tree
+```
+
+##### Entornos Virtuales
+
+###### Crear un entorno virtual
+
+```bash
+uv venv
+```
+
+Crea `.venv/` en el directorio actual.
+
+###### Crear con nombre personalizado
+
+```bash
+uv venv mi-entorno
+```
+
+###### Crear con versión de Python específica
+
+```bash
+uv venv --python 3.11
+uv venv --python 3.12
+```
+
+###### Activar el entorno virtual
+
+**Linux / macOS:**
+
+```bash
+source .venv/bin/activate
+```
+
+**Windows (CMD):**
+
+```cmd
+.venv\Scripts\activate
+```
+
+**Windows (PowerShell):**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+###### Desactivar el entorno virtual
+
+```bash
+deactivate
+```
+
+###### Ejecutar sin activar el entorno (recomendado con uv)
+
+```bash
+uv run python script.py
+uv run pytest
+uv run flask run
+```
+
+---
+
+##### Gestión de Versiones de Python
+
+`uv` puede instalar y gestionar versiones de Python sin necesidad de `pyenv`.
+
+###### Ver versiones de Python disponibles
+
+```bash
+uv python list
+```
+
+###### Instalar una versión de Python
+
+```bash
+uv python install 3.11
+uv python install 3.12
+uv python install 3.13
+```
+
+###### Instalar múltiples versiones
+
+```bash
+uv python install 3.11 3.12 3.13
+```
+
+###### Ver versiones instaladas
+
+```bash
+uv python list --only-installed
+```
+
+###### Establecer versión de Python para el proyecto
+
+```bash
+uv python pin 3.14.10 --global
+```
+
+🔗 [Python version files](https://docs.astral.sh/uv/concepts/python-versions/#python-version-files)
+
+A global `python-version` file can be created in the user configuration directory with the uv python pin `--global command`.
+
+###### Establecer versión de Python globalmente
+
+```bash
+uv python pin 3.11
+```
+
+Esto crea o actualiza el archivo `.python-version`.
+
+###### Encontrar ruta de Python
+
+```bash
+uv python find
+uv python find 3.11
+```
+
+##### Herramientas Globales (uv tool)
+
+Permite instalar herramientas de línea de comandos de forma global, aisladas del sistema.
+
+###### Instalar una herramienta global
+
+```bash
+uv tool install black
+uv tool install ruff
+uv tool install httpie
+uv tool install yt-dlp
+uv tool install cookiecutter
+```
+
+La forma recomendada de agregar Ruff a un proyecto es como una dependencia de desarrollo:
+
+🔗 [Managing dependencies](https://docs.astral.sh/uv/concepts/projects/dependencies/) ↗️
+
+```bash
+uv add --dev ruff
+```
+
+Confirmar la instalación:
+
+```bash
+uv ruff --version
+```
+
+Linting con `ruff check`
+
+```bash
+# Revisa todos los archivos en el directorio actual
+uv run ruff check .
+
+# Revisa un archivo específico
+uv run ruff check src/main.py
+
+# Revisa un directorio específico
+uv run ruff check src/
+
+# Arreglar automáticamente los problemas encontrados en el directorio actual
+uv run ruff check --fix .
+
+# Arreglar automáticamente los problemas encontrados en el directorio actual, solo los problemas de tipo I001
+uv run ruff check --fix --select I001 .
+
+# Arreglar automáticamente los problemas encontrados en un archivo específico
+# solo los problemas de tipo E501 en el archivo especificado
+uv run ruff check --fix --select E501 folder/main.py
+
+# Arreglar automáticamente los problemas encontrados en el directorio actual, solo los problemas de tipo I
+uv run ruff check --select I --fix .
+```
+
+Formatting con `ruff check`
+
+```bash
+# Formatee todos los archivos Python
+uv run ruff format .
+
+# Revisar si los archivos están formateados correctamente sin modificarlos
+uv run ruff format --check .
+
+# Mostrar un diff de lo que cambiaría
+uv run ruff format --diff .
+```
+
+##### Ejecutar herramienta sin instalar (temporal)
+
+```bash
+uvx black mi_archivo.py
+uvx ruff check .
+uvx pytest
+```
+
+> `uvx` es un atajo de `uv tool run`
+
+##### Actualizar una herramienta
+
+```bash
+uv tool upgrade black
+```
+
+##### Actualizar todas las herramientas
+
+```bash
+uv tool upgrade --all
+```
+
+##### Ver herramientas instaladas
+
+```bash
+uv tool list
+```
+
+##### Desinstalar una herramienta
+
+```bash
+uv tool uninstall black
+```
+
+###### Comandos de pip compatibles
+
+`uv` incluye una interfaz compatible con `pip` para facilitar la migración.
+
+###### Instalar paquetes
+
+```bash
+uv pip install requests
+uv pip install -r requirements.txt
+uv pip install "django>=4.2,<5.0"
+```
+
+###### Desinstalar paquetes
+
+```bash
+uv pip uninstall requests
+uv pip uninstall -y requests   # sin confirmación
+```
+
+###### Listar paquetes instalados
+
+```bash
+uv pip list
+uv pip list --outdated         # paquetes con actualizaciones disponibles
+```
+
+###### Ver info de un paquete
+
+```bash
+uv pip show requests
+```
+
+###### Verificar dependencias rotas
+
+```bash
+uv pip check
+```
+
+###### Exportar dependencias
+
+```bash
+uv pip freeze > requirements.txt
+```
+
+###### Instalar en modo editable (desarrollo)
+
+```bash
+uv pip install -e .
+```
+
+###### Forzar reinstalación
+
+```bash
+uv pip install --force-reinstall requests
+```
+
+##### Ejecutar Scripts
+
+###### Ejecutar un script Python
+
+```bash
+uv run script.py
+uv run python script.py
+```
+
+###### Ejecutar con dependencias inline (PEP 723)
+
+Puedes declarar dependencias directamente en el script:
+
+```python
+# script.py
+# /// script
+# requires-python = ">=3.11"
+# dependencies = [
+#   "requests",
+#   "rich",
+# ]
+# ///
+
+import requests
+from rich import print
+print(requests.get("https://api.github.com").json())
+```
+
+```bash
+uv run script.py   # instala dependencias automáticamente
+```
+
+###### Ejecutar módulos
+
+```bash
+uv run -m pytest
+uv run -m http.server 8080
+```
+
+###### Ejecutar comandos del entorno
+
+```bash
+uv run flask run
+uv run uvicorn main:app --reload
+uv run manage.py runserver
+```
+
+##### Árbol de Dependencias
+
+###### Ver árbol completo del proyecto
+
+```bash
+uv tree
+```
+
+###### Ver árbol de un paquete específico
+
+```bash
+uv tree --package requests
+```
+
+###### Ver dependencias inversas (qué usa este paquete)
+
+```bash
+uv tree --invert --package urllib3
+```
+
+###### Ver árbol con profundidad limitada
+
+```bash
+uv tree --depth 2
+```
+
+Ejemplo de salida:
+
+```
+mi-proyecto v0.1.0
+├── requests v2.31.0
+│   ├── certifi v2024.2.2
+│   ├── charset-normalizer v3.3.2
+│   ├── idna v3.6
+│   └── urllib3 v2.2.1
+└── fastapi v0.110.0
+    ├── pydantic v2.6.4
+    └── starlette v0.36.3
+```
+
+##### Archivo de Configuración
+
+`uv` usa `pyproject.toml` como archivo principal de configuración.
+
+Ejemplo de `pyproject.toml`
+
+```toml
+[project]
+name = "mi-proyecto"
+version = "0.1.0"
+description = "Mi proyecto Python"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31.0",
+    "fastapi>=0.110.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=24.0",
+    "ruff>=0.3.0",
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+```
+
+##### Configuración global de uv
+
+En Linux/macOS: `~/.config/uv/uv.toml`
+
+```toml
+# Índice de paquetes alternativo
+index-url = "https://pypi.org/simple"
+
+# No crear entornos virtuales automáticamente
+no-venv = false
+
+# Cache
+cache-dir = "~/.cache/uv"
+```
+
+##### Referencia rápida de comandos
+
+###### Proyectos
+
+| Comando          | Descripción                        |
+| ---------------- | ---------------------------------- |
+| `uv init nombre` | Crear proyecto nuevo               |
+| `uv sync`        | Instalar dependencias del proyecto |
+| `uv lock`        | Generar/actualizar lock file       |
+| `uv build`       | Construir paquete distribuible     |
+| `uv publish`     | Publicar en PyPI                   |
+
+###### Dependencias
+
+| Comando                | Descripción                       |
+| ---------------------- | --------------------------------- |
+| `uv add paquete`       | Agregar dependencia               |
+| `uv add --dev paquete` | Agregar dependencia de desarrollo |
+| `uv remove paquete`    | Eliminar dependencia              |
+| `uv tree`              | Ver árbol de dependencias         |
+
+###### Entornos
+
+| Comando                 | Descripción                  |
+| ----------------------- | ---------------------------- |
+| `uv venv`               | Crear entorno virtual        |
+| `uv venv --python 3.11` | Crear con versión específica |
+| `uv run comando`        | Ejecutar en el entorno       |
+
+###### Python
+
+| Comando                  | Descripción                |
+| ------------------------ | -------------------------- |
+| `uv python list`         | Ver versiones disponibles  |
+| `uv python install 3.12` | Instalar versión de Python |
+| `uv python pin 3.11`     | Fijar versión del proyecto |
+
+###### Herramientas globales
+
+| Comando                   | Descripción                       |
+| ------------------------- | --------------------------------- |
+| `uv tool install paquete` | Instalar herramienta global       |
+| `uv tool upgrade --all`   | Actualizar todas las herramientas |
+| `uv tool list`            | Ver herramientas instaladas       |
+| `uvx paquete`             | Ejecutar sin instalar             |
+
+###### pip compatible
+
+| Comando                    | Descripción           |
+| -------------------------- | --------------------- |
+| `uv pip install paquete`   | Instalar paquete      |
+| `uv pip uninstall paquete` | Desinstalar paquete   |
+| `uv pip list`              | Listar paquetes       |
+| `uv pip freeze`            | Exportar dependencias |
+| `uv pip check`             | Verificar conflictos  |
+
+---
